@@ -1,5 +1,206 @@
 [
   {
+    "id": "url-a9972b90c90a6092",
+    "title": "v2.1.331",
+    "source": "web",
+    "sourceLabel": "Claude Code GitHub Releases",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
+    "summary": "What's changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535) Added an API connectivity section to claude d",
+    "application": "상현님 Hermes/AI agent·코딩 자동화·모델/API 변경·구현·AI 산업 신호 관점에서 10분 브리프 후보로 검토합니다.",
+    "duration": "",
+    "tags": [
+      "AI",
+      "daily-brief",
+      "official",
+      "coding-agent",
+      "agent",
+      "api-change",
+      "model-lab",
+      "infra-investment",
+      "기술구현",
+      "AI브리프"
+    ],
+    "domains": [
+      "기술구현",
+      "AI브리프"
+    ],
+    "status": "신규",
+    "read": false,
+    "saved": false,
+    "failed": false,
+    "createdAt": "2026-11-24T06:34:41+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
+    "notes": [
+      "자동 수집: 한국어 10분 AI 브리프 후보",
+      "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
+    ],
+    "criteria": {
+      "alreadyImplemented": false,
+      "reducesRepeatedWork": true,
+      "oneWeekExperiment": true,
+      "sensitiveRisk": "낮음: 공개 RSS/Atom/뉴스 URL만 저장"
+    }
+  },
+  {
+    "id": "url-2c2222474a62f387",
+    "title": "Issue statuses and repository boards are in public preview",
+    "source": "web",
+    "sourceLabel": "GitHub Changelog",
+    "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
+    "summary": "Open or closed doesn’t always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what’s in flight… The post Issue statuses and repository boards are in public preview appeared first on The GitHub Blog .",
+    "application": "상현님 Hermes/AI agent·코딩 자동화·모델/API 변경·구현·AI 산업 신호 관점에서 10분 브리프 후보로 검토합니다.",
+    "duration": "",
+    "tags": [
+      "AI",
+      "daily-brief",
+      "official",
+      "coding-automation",
+      "기술구현",
+      "AI브리프"
+    ],
+    "domains": [
+      "기술구현",
+      "AI브리프"
+    ],
+    "status": "신규",
+    "read": false,
+    "saved": false,
+    "failed": false,
+    "createdAt": "2026-11-24T05:37:11+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
+    "notes": [
+      "자동 수집: 한국어 10분 AI 브리프 후보",
+      "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
+    ],
+    "criteria": {
+      "alreadyImplemented": false,
+      "reducesRepeatedWork": true,
+      "oneWeekExperiment": true,
+      "sensitiveRisk": "낮음: 공개 RSS/Atom/뉴스 URL만 저장"
+    }
+  },
+  {
+    "id": "url-895b540db6a8889e",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "source": "web",
+    "sourceLabel": "Google DeepMind Blog",
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+    "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+    "application": "상현님 Hermes/AI agent·코딩 자동화·모델/API 변경·구현·AI 산업 신호 관점에서 10분 브리프 후보로 검토합니다.",
+    "duration": "",
+    "tags": [
+      "AI",
+      "daily-brief",
+      "official",
+      "model-research",
+      "agent",
+      "기술구현",
+      "AI브리프"
+    ],
+    "domains": [
+      "기술구현",
+      "AI브리프"
+    ],
+    "status": "신규",
+    "read": false,
+    "saved": false,
+    "failed": false,
+    "createdAt": "2026-11-24T01:59:40+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
+    "notes": [
+      "자동 수집: 한국어 10분 AI 브리프 후보",
+      "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
+    ],
+    "criteria": {
+      "alreadyImplemented": false,
+      "reducesRepeatedWork": true,
+      "oneWeekExperiment": true,
+      "sensitiveRisk": "낮음: 공개 RSS/Atom/뉴스 URL만 저장"
+    }
+  },
+  {
+    "id": "url-4182359e79e632d3",
+    "title": "Claude Platform release notes — November 23, 2026",
+    "source": "web",
+    "sourceLabel": "Claude Platform Release Notes",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "summary": "We’ve launched Enterprise Frontier Safeguards (EFS) in beta on Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed). EFS is Zero Data Retention (ZDR) for eligible organizations that use Claude’s most capable models . Anthropic doesn’t retain your prompts and responses. Encrypted copies of them, called Sealed Safety D",
+    "application": "상현님 Hermes/AI agent·코딩 자동화·모델/API 변경·구현·AI 산업 신호 관점에서 10분 브리프 후보로 검토합니다.",
+    "duration": "",
+    "tags": [
+      "AI",
+      "daily-brief",
+      "official",
+      "model-api",
+      "api-change",
+      "model-lab",
+      "기술구현",
+      "AI브리프",
+      "agent",
+      "infra-investment",
+      "implementation"
+    ],
+    "domains": [
+      "기술구현",
+      "AI브리프"
+    ],
+    "status": "신규",
+    "read": false,
+    "saved": false,
+    "failed": false,
+    "createdAt": "2026-11-23T09:00:00+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
+    "notes": [
+      "자동 수집: 한국어 10분 AI 브리프 후보",
+      "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
+    ],
+    "criteria": {
+      "alreadyImplemented": false,
+      "reducesRepeatedWork": true,
+      "oneWeekExperiment": true,
+      "sensitiveRisk": "낮음: 공개 RSS/Atom/뉴스 URL만 저장"
+    }
+  },
+  {
+    "id": "url-00d52199bef25f9e",
+    "title": "How to build and maintain an agentic evaluation",
+    "source": "web",
+    "sourceLabel": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/agentic-evals",
+    "summary": "AI 관련 신규 원문입니다. 원문 확인 후 세부 요약을 보강하세요.",
+    "application": "상현님 Hermes/AI agent·코딩 자동화·모델/API 변경·구현·AI 산업 신호 관점에서 10분 브리프 후보로 검토합니다.",
+    "duration": "",
+    "tags": [
+      "AI",
+      "daily-brief",
+      "official",
+      "models-tooling",
+      "agent",
+      "기술구현",
+      "AI브리프"
+    ],
+    "domains": [
+      "기술구현",
+      "AI브리프"
+    ],
+    "status": "신규",
+    "read": false,
+    "saved": false,
+    "failed": false,
+    "createdAt": "2026-11-23T09:00:00+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
+    "notes": [
+      "자동 수집: 한국어 10분 AI 브리프 후보",
+      "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
+    ],
+    "criteria": {
+      "alreadyImplemented": false,
+      "reducesRepeatedWork": true,
+      "oneWeekExperiment": true,
+      "sensitiveRisk": "낮음: 공개 RSS/Atom/뉴스 URL만 저장"
+    }
+  },
+  {
     "id": "url-1a10f1676d46fc01",
     "title": "Perplexity and Intelligence",
     "source": "web",
@@ -25,7 +226,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-22T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -63,7 +264,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-22T08:56:28+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -105,7 +306,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-21T07:32:56+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -144,7 +345,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-20T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -185,7 +386,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-20T16:12:24+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -224,7 +425,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-20T12:01:57+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -264,7 +465,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-20T11:49:57+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -303,7 +504,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-20T07:14:41+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -344,7 +545,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-19T10:14:04+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -383,7 +584,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-19T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -422,7 +623,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-19T07:04:50+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -461,7 +662,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-19T06:35:43+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -500,7 +701,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-19T03:53:43+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -539,7 +740,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-19T01:00:13+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -578,7 +779,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-18T17:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -617,7 +818,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-18T15:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -658,7 +859,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-18T08:17:45+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -697,7 +898,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-18T03:04:48+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -737,7 +938,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-18T03:00:59+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -776,7 +977,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-18T03:00:33+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -818,50 +1019,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-18T02:45:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
-    "notes": [
-      "자동 수집: 한국어 10분 AI 브리프 후보",
-      "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
-    ],
-    "criteria": {
-      "alreadyImplemented": false,
-      "reducesRepeatedWork": true,
-      "oneWeekExperiment": true,
-      "sensitiveRisk": "낮음: 공개 RSS/Atom/뉴스 URL만 저장"
-    }
-  },
-  {
-    "id": "url-4182359e79e632d3",
-    "title": "Claude Platform release notes — November 17, 2026",
-    "source": "web",
-    "sourceLabel": "Claude Platform Release Notes",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "summary": "We’ve launched Linked billing in beta with the user-profiles-billing-2026-10-01 beta header. Your customers can now pay for the Claude usage in your app through their own Claude organization. Once a customer links their organization, set billing_policy on each /v1/messages or /v1/chat/completions request to choose who pays. In the Claude Console, customers c",
-    "application": "상현님 Hermes/AI agent·코딩 자동화·모델/API 변경·구현·AI 산업 신호 관점에서 10분 브리프 후보로 검토합니다.",
-    "duration": "",
-    "tags": [
-      "AI",
-      "daily-brief",
-      "official",
-      "model-api",
-      "api-change",
-      "model-lab",
-      "기술구현",
-      "AI브리프",
-      "agent",
-      "infra-investment",
-      "implementation"
-    ],
-    "domains": [
-      "기술구현",
-      "AI브리프"
-    ],
-    "status": "신규",
-    "read": false,
-    "saved": false,
-    "failed": false,
-    "createdAt": "2026-11-17T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -899,7 +1057,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-17T00:50:22+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -938,7 +1096,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-16T17:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -976,7 +1134,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-16T15:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1015,7 +1173,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-16T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1054,7 +1212,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-15T08:59:28+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1094,7 +1252,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-14T05:40:05+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1133,7 +1291,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-14T05:40:01+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1172,7 +1330,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-14T03:27:13+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1213,7 +1371,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-14T03:23:48+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1251,7 +1409,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-14T02:02:35+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1290,7 +1448,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-14T00:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1329,7 +1487,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-13T23:05:22+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1368,7 +1526,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-13T21:22:41+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1407,7 +1565,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-13T18:04:13+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1447,7 +1605,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-13T07:55:19+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1487,7 +1645,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-13T07:12:13+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1526,7 +1684,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-13T03:00:50+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1566,7 +1724,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-12T07:03:25+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1606,7 +1764,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-12T06:18:30+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1646,7 +1804,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-12T02:19:52+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1687,7 +1845,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-12T00:11:59+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1726,7 +1884,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-11T14:01:16+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1767,7 +1925,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-11T13:49:48+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1806,7 +1964,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-11T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1848,7 +2006,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-11T05:05:17+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1889,7 +2047,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-11T04:26:51+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1929,7 +2087,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-11T02:04:10+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -1968,7 +2126,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-11T01:03:47+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2007,7 +2165,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-10T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2047,7 +2205,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-10T04:22:30+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2086,7 +2244,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-09T22:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2126,7 +2284,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-09T13:25:05+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2166,7 +2324,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-09T06:23:29+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2206,7 +2364,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-07T09:27:19+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2245,7 +2403,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-07T07:17:28+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2283,7 +2441,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-07T05:31:08+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2322,7 +2480,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-07T02:04:01+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2360,7 +2518,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-06T23:00:48+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2399,7 +2557,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-06T09:19:07+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2439,7 +2597,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-06T09:08:31+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2480,7 +2638,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-06T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2519,7 +2677,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-06T04:35:16+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2559,7 +2717,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-06T04:03:45+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2598,7 +2756,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-05T18:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2637,7 +2795,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-05T04:10:40+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2677,7 +2835,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-04T23:30:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2717,7 +2875,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-04T09:32:19+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2758,7 +2916,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-04T09:01:03+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2798,7 +2956,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-04T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2837,7 +2995,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-04T08:13:45+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2876,7 +3034,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-04T05:24:07+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2916,7 +3074,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-04T01:29:48+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2956,7 +3114,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-04T00:11:46+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -2997,7 +3155,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-03T10:25:46+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3036,7 +3194,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-03T03:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3074,7 +3232,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-03T00:14:46+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3113,7 +3271,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-02T18:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3152,7 +3310,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-02T10:51:42+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3190,7 +3348,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-02T03:40:45+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3229,7 +3387,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-01T08:15:22+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3268,7 +3426,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-11-01T01:05:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3308,7 +3466,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-31T10:01:35+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3346,7 +3504,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-31T02:57:24+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3385,7 +3543,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-30T18:30:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3424,7 +3582,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-30T10:06:26+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3464,7 +3622,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-30T07:48:29+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3503,7 +3661,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-30T02:14:38+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3542,7 +3700,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-30T02:00:26+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3581,7 +3739,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-30T02:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3620,7 +3778,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-29T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3659,7 +3817,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-29T02:00:58+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3698,7 +3856,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-29T01:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3737,7 +3895,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-29T00:45:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3776,7 +3934,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-29T00:33:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3816,7 +3974,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-29T00:30:42+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3855,7 +4013,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-29T00:30:15+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3895,7 +4053,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-28T06:36:55+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3934,7 +4092,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-28T05:24:20+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -3975,7 +4133,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-27T23:41:25+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4014,7 +4172,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-27T07:31:30+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4053,7 +4211,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-27T06:51:23+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4094,7 +4252,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-27T04:15:53+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4134,7 +4292,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-26T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4174,7 +4332,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-25T17:53:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4213,7 +4371,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-24T08:42:03+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4254,7 +4412,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-24T08:39:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4293,7 +4451,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-24T04:40:54+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4332,7 +4490,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-24T04:06:44+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4372,7 +4530,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-24T02:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4411,7 +4569,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-24T00:03:30+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4450,7 +4608,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-23T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4489,7 +4647,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-23T09:17:51+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4528,7 +4686,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-23T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4568,7 +4726,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-23T07:19:17+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4607,7 +4765,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-23T07:18:57+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4646,7 +4804,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-23T05:44:28+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4685,7 +4843,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-23T04:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4725,7 +4883,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-23T03:09:56+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4765,7 +4923,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-22T07:17:02+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4804,7 +4962,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-22T01:43:23+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4844,7 +5002,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-21T22:04:19+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4885,7 +5043,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-21T21:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4925,7 +5083,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-21T15:54:09+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -4967,7 +5125,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-21T12:16:31+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5005,7 +5163,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-21T05:46:50+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5043,7 +5201,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-21T01:11:53+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5082,7 +5240,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-20T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5120,7 +5278,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-20T06:34:39+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5160,7 +5318,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-20T06:32:18+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5201,7 +5359,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-19T21:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5239,7 +5397,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-19T19:37:30+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5277,7 +5435,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-19T19:29:09+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5316,7 +5474,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-19T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5355,7 +5513,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-19T08:16:16+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5393,7 +5551,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-17T05:53:06+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5432,7 +5590,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-16T23:00:32+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5470,7 +5628,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-16T11:16:35+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5508,7 +5666,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-16T10:44:47+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5546,7 +5704,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-16T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5586,7 +5744,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-16T04:35:13+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5626,7 +5784,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-16T04:22:06+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5665,7 +5823,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-16T04:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5704,7 +5862,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-15T22:49:20+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5743,7 +5901,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-15T18:08:45+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5782,7 +5940,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-15T05:01:35+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5821,7 +5979,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-15T03:24:25+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5860,7 +6018,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-14T22:49:15+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5900,7 +6058,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-14T11:49:42+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5940,7 +6098,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-14T07:28:54+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -5978,7 +6136,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-14T02:05:48+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6017,7 +6175,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-14T01:12:36+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6056,7 +6214,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-14T01:01:52+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6095,7 +6253,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-14T00:20:10+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6134,7 +6292,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-13T22:32:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6173,7 +6331,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-13T03:18:17+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6212,7 +6370,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-13T01:30:11+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6252,7 +6410,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-13T00:54:36+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6292,7 +6450,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-11T03:53:39+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6331,7 +6489,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-10T11:04:12+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6370,7 +6528,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-10T04:28:59+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6409,7 +6567,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-10T00:20:29+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6448,7 +6606,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-09T21:54:06+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6487,7 +6645,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-09T09:34:43+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6527,7 +6685,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-09T04:48:38+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6567,7 +6725,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-08T14:03:54+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6606,7 +6764,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-08T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6646,7 +6804,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-08T05:12:18+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6686,7 +6844,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-08T03:10:20+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6726,7 +6884,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-08T00:46:17+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6765,7 +6923,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-08T00:46:13+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6805,7 +6963,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-07T09:16:45+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6845,7 +7003,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-07T08:43:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6885,7 +7043,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-07T08:04:13+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6926,7 +7084,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-07T05:18:19+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -6966,7 +7124,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-07T03:59:30+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7006,7 +7164,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-06T08:56:47+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7046,7 +7204,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-06T05:01:09+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7086,7 +7244,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-06T02:26:54+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7125,7 +7283,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-06T00:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7164,7 +7322,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-05T08:34:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7203,7 +7361,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-04T08:07:17+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7242,7 +7400,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-04T07:56:48+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7281,7 +7439,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-03T07:18:23+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7321,7 +7479,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-03T05:19:57+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7361,7 +7519,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-03T04:13:50+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7401,7 +7559,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-03T03:24:19+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7441,7 +7599,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-03T01:15:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7479,7 +7637,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-03T00:19:50+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7518,7 +7676,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-02T22:18:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7558,7 +7716,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-02T04:11:26+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7598,7 +7756,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-02T03:43:19+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7638,7 +7796,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-02T01:30:10+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7677,7 +7835,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-01T15:29:01+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7716,7 +7874,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-10-01T05:01:45+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7755,7 +7913,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-30T07:20:28+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7794,7 +7952,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-29T22:07:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7833,7 +7991,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-25T03:38:05+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7872,7 +8030,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-24T06:20:29+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7912,7 +8070,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-24T04:19:15+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7951,7 +8109,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-24T00:00:57+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -7990,7 +8148,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-23T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8029,7 +8187,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-23T11:14:54+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8069,7 +8227,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-23T09:34:18+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8108,7 +8266,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-23T06:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8149,7 +8307,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-23T02:10:23+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8188,7 +8346,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-23T01:38:14+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8227,7 +8385,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-22T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8266,7 +8424,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-22T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8304,7 +8462,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-22T06:13:18+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8343,7 +8501,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-22T03:14:15+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8383,7 +8541,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-21T23:54:12+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8421,7 +8579,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-21T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8462,7 +8620,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-21T04:22:19+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8503,7 +8661,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-19T12:10:40+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8542,7 +8700,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-19T08:57:57+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8582,7 +8740,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-19T08:12:28+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8620,7 +8778,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-19T05:17:22+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8660,7 +8818,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-19T04:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8701,7 +8859,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-19T03:06:32+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8740,7 +8898,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-19T01:37:50+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8780,7 +8938,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-18T23:34:20+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8821,7 +8979,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-18T06:08:50+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8863,7 +9021,7 @@
     "saved": true,
     "failed": false,
     "createdAt": "2026-09-17T12:15:26+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "한국어 자동 생성 자막 기반 요약: 고유명사와 일부 용어에 인식 오류 가능",
       "핵심 프레임: 폭-깊이-통합-완성",
@@ -8905,7 +9063,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-17T09:12:02+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8945,7 +9103,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-17T03:09:49+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -8984,7 +9142,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-17T02:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9023,7 +9181,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-16T07:47:07+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9061,7 +9219,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-16T05:54:41+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9101,7 +9259,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-16T05:23:03+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9140,7 +9298,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-16T02:05:57+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9179,7 +9337,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-16T01:00:44+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9220,7 +9378,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-15T07:12:54+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9260,7 +9418,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-15T07:08:56+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9299,7 +9457,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-15T01:37:25+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9338,7 +9496,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-15T01:05:27+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9378,7 +9536,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-14T09:28:10+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9417,7 +9575,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-14T03:19:39+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9455,7 +9613,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-13T04:45:44+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9495,7 +9653,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-12T14:56:05+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9535,7 +9693,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-12T09:42:25+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9574,7 +9732,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-12T07:49:18+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9613,7 +9771,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-12T06:30:30+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9655,7 +9813,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-12T04:17:55+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9694,7 +9852,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-11T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9734,7 +9892,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-11T07:55:07+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9775,7 +9933,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-11T05:30:54+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9814,7 +9972,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-11T05:20:58+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9854,7 +10012,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-11T01:54:01+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9896,7 +10054,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-10T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9936,7 +10094,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-10T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -9976,7 +10134,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-10T05:08:14+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10015,7 +10173,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-10T04:58:14+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10054,7 +10212,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-09T21:21:01+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10093,7 +10251,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-09T05:37:31+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10132,7 +10290,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-09T01:46:05+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10170,7 +10328,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-08T23:23:07+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10209,7 +10367,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-08T05:00:18+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10249,7 +10407,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-08T03:29:07+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10289,7 +10447,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-06T17:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10328,7 +10486,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-06T00:51:09+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10367,7 +10525,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-06T00:01:02+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10408,7 +10566,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-05T06:05:01+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10447,7 +10605,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-05T04:58:10+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10487,7 +10645,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-05T02:38:48+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10526,7 +10684,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-04T08:48:12+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10565,7 +10723,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-04T05:30:53+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10606,7 +10764,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-04T05:18:41+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10646,7 +10804,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-04T04:40:14+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10685,7 +10843,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-03T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10724,7 +10882,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-03T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10763,7 +10921,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-03T07:33:51+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10801,7 +10959,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-02T06:39:07+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10841,7 +10999,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-02T04:03:01+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10880,7 +11038,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-02T02:53:52+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10920,7 +11078,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-02T02:08:51+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -10959,7 +11117,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-09-01T04:46:55+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11000,7 +11158,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-31T17:39:54+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11039,7 +11197,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-31T13:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11079,7 +11237,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-31T08:59:47+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11118,7 +11276,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-31T00:46:22+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11157,7 +11315,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-29T05:13:22+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11195,7 +11353,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-29T03:19:32+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11234,7 +11392,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-28T20:37:19+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11275,7 +11433,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-28T15:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11316,7 +11474,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-28T07:50:25+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11356,7 +11514,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-28T07:46:04+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11395,7 +11553,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-28T07:12:20+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11434,7 +11592,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-28T01:11:32+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11473,7 +11631,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-27T08:52:58+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11512,7 +11670,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-27T08:06:39+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11551,7 +11709,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-27T07:08:38+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11590,7 +11748,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-27T02:01:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11629,7 +11787,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-26T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11667,7 +11825,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-26T07:31:52+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11707,7 +11865,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-26T05:05:26+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11745,7 +11903,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-25T20:39:24+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11785,7 +11943,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-25T16:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11824,7 +11982,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-25T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11863,7 +12021,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-24T09:19:35+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11900,7 +12058,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-22T05:30:15+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11942,7 +12100,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-22T04:54:23+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -11979,7 +12137,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-22T02:51:01+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12018,7 +12176,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-22T01:58:19+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12058,7 +12216,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-22T01:07:15+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12098,7 +12256,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-22T01:03:36+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12135,7 +12293,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-21T20:59:48+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12174,7 +12332,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-21T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12211,7 +12369,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-21T07:15:12+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12250,7 +12408,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-21T05:33:51+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12289,7 +12447,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-21T00:37:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12326,7 +12484,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-21T00:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12363,7 +12521,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-20T22:09:23+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12400,7 +12558,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-20T16:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12440,7 +12598,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-20T08:16:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 한국어 10분 AI 브리프 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12477,7 +12635,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-20T04:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12514,7 +12672,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-19T17:44:55+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12551,7 +12709,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-19T17:12:33+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12588,7 +12746,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-19T16:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12625,7 +12783,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-19T06:16:37+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12662,7 +12820,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-19T04:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12699,7 +12857,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-18T20:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12736,7 +12894,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-18T20:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12773,7 +12931,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-18T20:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12810,7 +12968,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-17T14:30:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12847,7 +13005,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-17T14:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12884,7 +13042,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-17T12:15:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12921,7 +13079,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-16T23:46:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12958,7 +13116,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-15T21:59:13+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -12995,7 +13153,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-15T18:11:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13032,7 +13190,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-14T13:36:08+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13069,7 +13227,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-14T02:04:18+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13106,7 +13264,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-13T20:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13143,7 +13301,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-13T19:05:06+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13180,7 +13338,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-13T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13217,7 +13375,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-13T18:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13254,7 +13412,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-13T01:19:15+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13291,7 +13449,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-12T23:01:59+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13328,7 +13486,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-12T15:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13365,7 +13523,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-12T09:53:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13402,7 +13560,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-12T09:44:04+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13439,7 +13597,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-11T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13476,7 +13634,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-11T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13513,7 +13671,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-11T17:37:59+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13550,7 +13708,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-11T17:37:59+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13587,7 +13745,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-11T16:07:26+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13624,7 +13782,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-11T02:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13661,7 +13819,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-10T23:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13698,7 +13856,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-10T21:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13735,7 +13893,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-10T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13772,7 +13930,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-10T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13809,7 +13967,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-08T16:17:55+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13846,7 +14004,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-08T00:20:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13883,7 +14041,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-07T18:38:46+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13920,7 +14078,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-07T18:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13957,7 +14115,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-07T14:18:31+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -13994,7 +14152,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-07T12:43:54+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14031,7 +14189,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-07T00:06:15+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14068,7 +14226,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-06T23:48:44+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14105,7 +14263,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-06T19:14:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14142,7 +14300,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-06T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14179,7 +14337,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-06T15:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14216,7 +14374,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-06T05:48:34+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14253,7 +14411,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-06T02:02:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14290,7 +14448,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-05T16:18:52+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14327,7 +14485,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-05T15:20:41+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14364,7 +14522,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-05T04:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14401,7 +14559,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-04T22:10:33+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14438,7 +14596,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-04T13:28:08+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14475,7 +14633,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-04T10:32:50+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14512,7 +14670,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-03T16:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14549,7 +14707,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-03T09:15:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14586,7 +14744,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-01T15:13:28+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14623,7 +14781,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-01T10:47:23+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14660,7 +14818,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-01T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14697,7 +14855,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-01T00:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14734,7 +14892,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-08-01T00:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14771,7 +14929,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-31T20:06:05+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14808,7 +14966,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-31T18:31:03+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14845,7 +15003,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-31T16:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14882,7 +15040,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-31T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14919,7 +15077,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-31T00:00:59+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14956,7 +15114,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-30T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -14993,7 +15151,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-30T12:52:17+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15030,7 +15188,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-30T09:16:29+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15067,7 +15225,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-30T01:02:10+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15104,7 +15262,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-29T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15141,7 +15299,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-29T17:41:27+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15178,7 +15336,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-29T15:33:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15215,7 +15373,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-29T11:23:05+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15252,7 +15410,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-29T06:33:48+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15289,7 +15447,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-29T02:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15326,7 +15484,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-29T01:51:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15363,7 +15521,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-28T18:30:51+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15400,7 +15558,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-28T14:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15437,7 +15595,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-27T12:30:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15474,7 +15632,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-27T11:29:53+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15511,7 +15669,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-26T21:53:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15548,7 +15706,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-26T14:18:30+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15585,7 +15743,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-26T11:25:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15622,7 +15780,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-26T09:34:52+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15659,7 +15817,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-25T16:54:10+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15696,7 +15854,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-25T15:58:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15733,7 +15891,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-25T10:28:51+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15770,7 +15928,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-25T08:00:21+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15807,7 +15965,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-24T00:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15844,7 +16002,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-22T22:38:54+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15881,7 +16039,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-22T22:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15918,7 +16076,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-22T22:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15955,7 +16113,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-22T21:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -15992,7 +16150,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-22T14:30:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16029,7 +16187,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-22T02:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16066,7 +16224,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-22T00:16:30+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16103,7 +16261,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-21T22:21:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16140,7 +16298,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-21T16:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16177,7 +16335,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-21T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16214,7 +16372,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-21T01:55:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16251,7 +16409,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-20T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16288,7 +16446,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-20T15:40:38+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16325,7 +16483,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-20T12:06:21+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16362,7 +16520,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-20T08:39:23+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16399,7 +16557,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-19T10:48:14+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16436,7 +16594,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-18T17:10:37+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16473,7 +16631,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-18T10:31:06+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16510,7 +16668,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-17T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16547,7 +16705,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-17T01:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16584,7 +16742,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-16T18:30:42+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16621,7 +16779,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-16T10:38:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16658,7 +16816,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-16T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16695,7 +16853,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-15T22:22:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16732,7 +16890,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-15T21:17:40+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16769,7 +16927,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-15T21:17:07+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16806,7 +16964,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-15T21:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16843,7 +17001,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-15T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16880,7 +17038,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-15T03:45:57+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16917,7 +17075,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-14T19:28:24+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16954,7 +17112,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-14T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -16991,7 +17149,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-14T13:25:46+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17028,7 +17186,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-14T11:54:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17065,7 +17223,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-10T16:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17102,7 +17260,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-10T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17139,7 +17297,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-09T22:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17176,7 +17334,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-09T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17213,7 +17371,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-09T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17250,7 +17408,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-06T00:23:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17287,7 +17445,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-05T00:02:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17324,7 +17482,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-03T23:25:43+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17361,7 +17519,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-03T11:42:42+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17398,7 +17556,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-02T08:30:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17435,7 +17593,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-02T07:19:13+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17472,7 +17630,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-07-01T01:02:40+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17509,7 +17667,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-30T18:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17546,7 +17704,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-30T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17583,7 +17741,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-30T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17620,7 +17778,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-30T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17657,7 +17815,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-29T20:03:45+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17694,7 +17852,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-29T16:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17731,7 +17889,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-29T08:56:57+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17768,7 +17926,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-29T02:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17805,7 +17963,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-28T14:34:21+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17842,7 +18000,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-28T02:31:40+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17879,7 +18037,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-27T14:11:25+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17916,7 +18074,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-26T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17953,7 +18111,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-25T11:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -17990,7 +18148,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-25T01:30:01+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18027,7 +18185,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-24T15:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18064,7 +18222,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-24T02:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18101,7 +18259,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-23T22:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18138,7 +18296,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-23T21:10:07+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18175,7 +18333,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-23T17:47:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18212,7 +18370,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-23T13:39:15+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18249,7 +18407,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-23T02:27:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18286,7 +18444,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-23T00:10:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18323,7 +18481,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-22T23:15:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18360,7 +18518,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-22T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18397,7 +18555,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-22T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18434,7 +18592,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-22T06:02:23+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18471,7 +18629,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-21T12:27:50+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18508,7 +18666,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-21T12:14:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18545,7 +18703,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-21T10:07:18+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18582,7 +18740,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-21T08:26:27+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18619,7 +18777,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-19T17:30:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18656,7 +18814,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-19T13:42:44+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18693,7 +18851,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-19T11:28:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18730,7 +18888,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-19T08:46:08+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18767,7 +18925,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-19T07:03:44+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18804,7 +18962,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-19T02:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18841,7 +18999,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-18T20:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18878,7 +19036,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-18T17:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18915,7 +19073,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-18T14:24:42+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18952,7 +19110,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-17T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -18989,7 +19147,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-17T15:34:09+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19026,7 +19184,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-17T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19063,7 +19221,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-17T06:29:50+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19100,7 +19258,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-16T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19137,7 +19295,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-16T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19174,7 +19332,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-15T14:42:01+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19211,7 +19369,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-15T11:14:02+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19248,7 +19406,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-15T10:58:32+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19285,7 +19443,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-15T09:54:10+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19322,7 +19480,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-15T02:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19359,7 +19517,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-13T23:57:46+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19396,7 +19554,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-13T22:52:15+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19433,7 +19591,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-13T13:53:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19470,7 +19628,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-13T08:25:39+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19507,7 +19665,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-12T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19544,7 +19702,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-12T15:33:14+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19581,7 +19739,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-12T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19618,7 +19776,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-12T05:58:33+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19655,7 +19813,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-11T17:08:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19692,7 +19850,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-11T13:55:47+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19729,7 +19887,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-11T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19766,7 +19924,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-11T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19803,7 +19961,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-11T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19840,7 +19998,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-11T01:24:11+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19877,7 +20035,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-10T21:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19914,7 +20072,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-10T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19951,7 +20109,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-10T00:16:25+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -19988,7 +20146,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-09T23:10:19+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20025,7 +20183,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-09T23:02:33+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20062,7 +20220,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-09T21:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20099,7 +20257,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-08T23:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20136,7 +20294,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-08T10:30:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20173,7 +20331,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-08T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20210,7 +20368,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-08T00:42:17+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20247,7 +20405,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-06T07:32:51+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20284,7 +20442,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-04T22:46:13+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20321,7 +20479,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-04T21:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20358,7 +20516,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-04T19:33:05+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20395,7 +20553,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-04T16:18:45+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20432,7 +20590,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-04T13:35:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20469,7 +20627,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-04T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20506,7 +20664,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-03T22:15:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20543,7 +20701,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-03T21:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20580,7 +20738,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-03T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20617,7 +20775,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-03T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20654,7 +20812,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-03T16:51:06+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20691,7 +20849,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-03T00:10:04+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20728,7 +20886,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-02T21:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20765,7 +20923,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-02T18:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20802,7 +20960,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-02T16:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20839,7 +20997,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-02T15:02:12+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20876,7 +21034,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-01T21:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20913,7 +21071,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-01T20:14:10+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20950,7 +21108,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-01T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -20987,7 +21145,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-06-01T17:54:31+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21024,7 +21182,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-31T08:00:18+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21061,7 +21219,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-29T21:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21098,7 +21256,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-29T21:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21137,7 +21295,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-29T18:37:13+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "공격 실행 절차는 보존하지 않음",
       "외부 발송/위치정보/토큰/권한 위험 높음"
@@ -21174,7 +21332,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-29T12:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21211,7 +21369,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-29T09:42:37+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21248,7 +21406,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-29T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21285,7 +21443,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-28T13:03:06+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21322,7 +21480,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-28T12:31:26+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21359,7 +21517,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-28T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21396,7 +21554,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-27T20:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21433,7 +21591,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-27T16:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21470,7 +21628,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-27T11:08:41+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21507,7 +21665,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-27T10:51:59+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21544,7 +21702,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-27T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21581,7 +21739,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-26T18:51:37+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21618,7 +21776,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-26T16:47:12+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21655,7 +21813,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-26T16:00:36+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21692,7 +21850,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-25T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21729,7 +21887,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-24T09:49:27+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21766,7 +21924,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-23T13:46:03+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21803,7 +21961,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-22T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21840,7 +21998,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-22T04:46:42+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21877,7 +22035,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-21T21:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21914,7 +22072,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-21T19:28:45+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21951,7 +22109,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-21T16:26:02+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -21988,7 +22146,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-21T13:58:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22025,7 +22183,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-20T16:24:26+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22062,7 +22220,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-20T13:32:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22111,7 +22269,7 @@
     "saved": true,
     "failed": false,
     "createdAt": "2026-05-20T12:29:58+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "한국어 자막은 없어서 영어 transcript와 yt-dlp 메타데이터 기준으로 처리함.",
       "Hermes 자체 업데이트 소개 영상이므로 현재 상현님 설치 버전에서 실제 지원 여부는 별도 확인 필요."
@@ -22149,7 +22307,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-20T09:43:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22186,7 +22344,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-20T09:23:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22223,7 +22381,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-20T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22260,7 +22418,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-20T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22297,7 +22455,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-20T05:12:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22334,7 +22492,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-20T03:26:51+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22383,7 +22541,7 @@
     "saved": true,
     "failed": false,
     "createdAt": "2026-05-19T20:08:30+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "한국어 자막은 없어서 영어 transcript와 yt-dlp 메타데이터 기준으로 처리함.",
       "유출 기반·홍보성 표현이 강하므로 공식 발표 후 재확인 필요."
@@ -22421,7 +22579,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-19T19:45:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22468,7 +22626,7 @@
     "saved": true,
     "failed": false,
     "createdAt": "2026-05-19T10:22:21+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [],
     "criteria": {
       "duplicate": false,
@@ -22503,7 +22661,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-19T08:27:09+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22552,7 +22710,7 @@
     "saved": true,
     "failed": false,
     "createdAt": "2026-05-18T21:12:17+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [],
     "criteria": {
       "duplicate": false,
@@ -22588,7 +22746,7 @@
     "saved": true,
     "failed": false,
     "createdAt": "2026-05-18T19:57:34+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [],
     "criteria": {}
   },
@@ -22617,7 +22775,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-18T19:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22654,7 +22812,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-18T13:20:24+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22691,7 +22849,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-18T10:02:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22734,7 +22892,7 @@
     "saved": true,
     "failed": false,
     "createdAt": "2026-05-18T00:06:45+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "외부 SaaS 연동은 권한과 민감정보 위험을 별도 검토한다.",
       "이미 구현된 Telegram/profile/cron 구조와 중복되는 제안은 제외한다.",
@@ -22782,7 +22940,7 @@
     "saved": true,
     "failed": false,
     "createdAt": "2026-05-18T00:06:45+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "신규 학습자료: 기존 data/digests.json에 없던 YouTube 영상.",
       "핵심 아이디어: 목표, 완료 조건, 테스트 방법을 함께 주면 에이전트가 장시간 자율 작업을 더 안전하게 수행한다.",
@@ -22818,7 +22976,7 @@
     "saved": true,
     "failed": false,
     "createdAt": "2026-05-17T20:20:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [],
     "criteria": {}
   },
@@ -22842,7 +23000,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-17T19:40:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [],
     "criteria": {}
   },
@@ -22871,7 +23029,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-16T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22908,7 +23066,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-15T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22945,7 +23103,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-15T09:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -22982,7 +23140,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-15T05:30:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
@@ -23019,7 +23177,7 @@
     "saved": false,
     "failed": false,
     "createdAt": "2026-05-13T20:00:00+09:00",
-    "updatedAt": "2026-11-23T07:11:51+09:00",
+    "updatedAt": "2026-11-24T07:11:26+09:00",
     "notes": [
       "자동 수집: 내일 아침 AI 기사 cron 후보",
       "투자 판단이 아니라 관찰·리서치·리스크 체크로만 사용"
